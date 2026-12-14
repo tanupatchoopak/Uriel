@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Resolving "โทรหาแม่" to a number. Optional: without it, calling and SMS
+         degrade gracefully and everything else is unaffected.
+         Note what is deliberately absent — no CALL_PHONE and no SEND_SMS. Archangel
+         only ever opens the dialer or the messaging app pre-filled, so it is
+         structurally incapable of placing a call or sending a message on its own,
+         rather than merely coded not to. -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+
+    <!-- One-time download of the offline wake-word model only; never used at runtime
+         for any cloud AI call. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Archangel"
+        android:supportsRtl="true">
+
+        <!-- The LLM's GPU backend loads OpenCL from the vendor partition, and Android
+             only exposes vendor native libraries to apps that ask for them by name.
+             Without these, the engine still *initializes* on GPU but the first
+             inference fails with "Can not find OpenCL library on this device".
+             required="false" so the app still installs on a device lacking them —
+             LlmEngine falls back to the CPU backend in that case. -->
+        <uses-native-library android:name="libOpenCL.so" android:required="false" />
+        <uses-native-library android:name="libvndksupport.so" android:required="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Archangel">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".service.OverlayService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+
+        <!-- Catches Spotify's OAuth redirect. Exported because the browser has to be
+             able to reach it; it accepts only this exact scheme+host and does nothing
+             but exchange the code it was handed.
+
+             Translucent rather than NoDisplay: NoDisplay requires finish() before
+             onResume() returns, and this activity has to outlive a network round trip
+             to exchange the code. With NoDisplay it crashed every time with
+             "Unable to resume activity". -->
+        <activity
+            android:name=".spotify.SpotifyAuthActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="archangel" android:host="spotify" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

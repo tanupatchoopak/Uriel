@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launcher mark (halo over a "U") in midnight, for the gold floating bubble. Same
+     geometry as ic_launcher_foreground, so the bubble and the icon read as one thing. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="@color/archangel_background"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M36,31 a18,5.5 0 1,0 36,0 a18,5.5 0 1,0 -36,0 Z" />
+    <path
+        android:fillColor="@color/archangel_background"
+        android:pathData="M38,42 L38,64 A16,16 0 0,0 70,64 L70,42 L62,42 L62,64 A8,8 0 0,1 46,64 L46,42 Z" />
+</vector>

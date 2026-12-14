@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark platform theme with the midnight ground, so the strips behind the status
+         and navigation bars (outside Compose's inset padding) match the app instead of
+         flashing white. -->
+    <style name="Theme.Archangel" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/archangel_background</item>
+        <item name="android:colorAccent">@color/archangel_primary</item>
+    </style>
+</resources>

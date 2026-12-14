@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors ui/theme/Theme.kt (Celestial) for the views and drawables Compose
+         does not draw: the floating bubble, the command panel, the launcher icon. -->
+    <color name="archangel_primary">#E3C06A</color>
+    <color name="archangel_on_primary">#1A1405</color>
+    <color name="archangel_background">#0B1026</color>
+    <color name="archangel_text">#F3EEDF</color>
+    <color name="archangel_muted">#B4BBD3</color>
+    <color name="archangel_outline">#3A4570</color>
+    <color name="archangel_bubble">#E3C06A</color>
+    <color name="archangel_dismiss_zone">#CCD32F2F</color>
+</resources>

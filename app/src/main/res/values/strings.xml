@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uriel</string>
+    <string name="onboarding_title">ตั้งค่า</string>
+    <string name="onboarding_mic_desc">อนุญาตให้ใช้ไมโครโฟนสำหรับสั่งงานด้วยเสียง</string>
+    <string name="onboarding_overlay_desc">อนุญาตให้แสดงปุ่มลอยเหนือแอพอื่น</string>
+    <string name="onboarding_notification_desc">อนุญาตการแจ้งเตือน (จำเป็นเพื่อให้เห็นปุ่ม "หยุด Uriel")</string>
+    <string name="onboarding_contacts_desc">อนุญาตให้อ่านรายชื่อผู้ติดต่อ (ไม่บังคับ — ใช้สำหรับ "โทรหาแม่")</string>
+    <string name="grant_permission">อนุญาต</string>
+    <string name="permission_granted">อนุญาตแล้ว</string>
+    <string name="start_assistant">เริ่มใช้งาน Uriel</string>
+    <string name="overlay_notification_title">Uriel กำลังทำงาน</string>
+    <string name="overlay_notification_text">แตะปุ่มลอยเพื่อสั่งงานด้วยเสียงหรือข้อความ</string>
+    <string name="stop_archangel">หยุด Uriel</string>
+    <string name="stopping_archangel">ปิด Uriel แล้วค่ะ</string>
+    <string name="llm_thinking">กำลังคิด…</string>
+
+    <!-- Phase 3 deep actions. Every one of these says "prepared for you", never
+         "done" — Archangel opens a screen and the user taps to finish. The user is
+         usually not looking at the phone, so a confirmation that overclaims is the
+         worst failure this app can have: silent and undetectable. -->
+    <string name="dial_prepared">เปิดหน้าโทรหา %1$s ให้แล้วค่ะ กดโทรออกได้เลย</string>
+    <string name="dial_failed">เปิดหน้าโทรออกไม่ได้ค่ะ</string>
+    <string name="sms_prepared">พิมพ์ข้อความถึง %1$s ไว้ให้แล้วค่ะ กดส่งได้เลย</string>
+    <string name="sms_failed">ไม่พบแอพส่งข้อความบนเครื่องค่ะ</string>
+    <string name="line_prepared">เปิดไลน์พร้อมข้อความให้แล้วค่ะ เลือกคนรับแล้วกดส่งได้เลย</string>
+    <string name="line_prepared_for">เปิดไลน์พร้อมข้อความให้แล้วค่ะ เลือก %1$s แล้วกดส่งได้เลย</string>
+    <string name="line_not_installed">ไม่พบแอพสำหรับส่งข้อความค่ะ</string>
+    <string name="contact_not_found">ไม่พบชื่อ %1$s ในรายชื่อค่ะ</string>
+    <string name="contacts_permission_needed">ยังไม่ได้รับอนุญาตให้อ่านรายชื่อค่ะ เปิดแอพ Uriel แล้วกดอนุญาตนะคะ</string>
+    <string name="navigate_prepared">เปิดแผนที่ไป %1$s ให้แล้วค่ะ</string>
+    <string name="navigate_fallback_web">เปิดแผนที่ไม่ได้ค่ะ ขอค้นหา %1$s ให้แทนนะคะ</string>
+    <string name="search_prepared">ค้นหา %1$s ให้แล้วค่ะ</string>
+    <string name="play_playing">เปิดเพลง %1$s ให้แล้วค่ะ</string>
+    <string name="play_no_device">ยังไม่พบเครื่องเล่นค่ะ ลองเปิดแอพสปอติฟายค้างไว้แล้วสั่งใหม่นะคะ</string>
+    <string name="play_not_found">ไม่พบเพลง %1$s ในสปอติฟายค่ะ</string>
+    <string name="play_playlist_not_found">ไม่พบเพลย์ลิสต์ %1$s ในสปอติฟายค่ะ</string>
+    <string name="spotify_connected">เชื่อมต่อสปอติฟายแล้ว</string>
+    <string name="spotify_connect_failed">เชื่อมต่อสปอติฟายไม่สำเร็จ</string>
+    <string name="onboarding_spotify_desc">เชื่อมต่อ Spotify (ไม่บังคับ — ใช้สำหรับ "เปิดเพลง…" ให้เล่นเองอัตโนมัติ ต้องมี Premium)</string>
+    <string name="spotify_connect">เชื่อมต่อ</string>
+    <string name="spotify_disconnect">ยกเลิกการเชื่อมต่อ</string>
+    <string name="alarm_set">ตั้งปลุก %1$s ให้แล้วค่ะ</string>
+    <string name="alarm_failed">ตั้งปลุกไม่ได้ค่ะ ไม่พบแอพนาฬิกาบนเครื่อง</string>
+    <string name="play_prepared">เปิดหน้าเพลง %1$s ให้แล้วค่ะ กดเล่นได้เลย</string>
+    <string name="play_opened">เปิดแอพเพลงให้แล้วค่ะ</string>
+    <string name="play_failed">ไม่พบแอพเพลงบนเครื่องค่ะ</string>
+    <string name="search_failed">เปิดหน้าค้นหาไม่ได้ค่ะ</string>
+    <string name="system_screen_prepared">เปิดหน้าตั้งค่า %1$s ให้แล้วค่ะ แตะเพื่อเปิดปิดได้เลย</string>
+    <string name="system_screen_fallback">เปิดหน้าตั้งค่านั้นไม่ได้ค่ะ เปิดหน้าตั้งค่าหลักให้แทนนะคะ</string>
+
+    <string name="system_screen_wifi">Wi-Fi</string>
+    <string name="system_screen_bluetooth">บลูทูธ</string>
+    <string name="system_screen_mobile_data">เน็ตมือถือ</string>
+    <string name="system_screen_airplane">โหมดเครื่องบิน</string>
+    <string name="system_screen_location">ตำแหน่ง</string>
+    <string name="system_screen_sound">เสียง</string>
+    <string name="system_screen_display">หน้าจอ</string>
+    <string name="system_screen_battery">แบตเตอรี่</string>
+    <string name="system_screen_alarms">นาฬิกาปลุก</string>
+
+    <string name="onboarding_llm_desc">โหมดเข้าใจภาษาธรรมชาติ (ไม่บังคับ) — ดาวน์โหลดโมเดล AI ประมาณ 2.6 GB ครั้งเดียว แล้วใช้งานออฟไลน์ตลอด</string>
+    <string name="llm_model_download">ดาวน์โหลด</string>
+    <string name="llm_model_ready">พร้อมใช้งาน</string>
+    <string name="llm_model_cancel">ยกเลิก</string>
+    <string name="llm_model_delete">ลบโมเดล (คืนพื้นที่ 2.6 GB)</string>
+    <string name="llm_model_progress">%1$d / %2$d MB</string>
+    <string name="llm_model_error">ดาวน์โหลดไม่สำเร็จ กดดาวน์โหลดอีกครั้งเพื่อโหลดต่อจากเดิม</string>
+    <string name="llm_model_no_space">พื้นที่ไม่พอ ต้องใช้ประมาณ 3 GB แต่เหลือ %1$d GB</string>
+    <string name="llm_model_keep_screen_on">เปิดหน้าจอนี้ไว้ระหว่างดาวน์โหลด ถ้าหยุดกลางคัน กดดาวน์โหลดใหม่จะโหลดต่อจากเดิม</string>
+    <string name="llm_model_metered_title">ยังไม่ได้ต่อ Wi-Fi</string>
+    <string name="llm_model_metered_body">ไฟล์ขนาดประมาณ 2.6 GB จะใช้เน็ตมือถือ ต้องการดาวน์โหลดต่อไหมคะ</string>
+    <string name="llm_model_metered_confirm">ดาวน์โหลดเลย</string>
+    <string name="llm_mode_on">โหมดเข้าใจภาษาธรรมชาติ: เปิดอยู่</string>
+    <string name="llm_mode_off">โหมดเข้าใจภาษาธรรมชาติ: ปิดอยู่ (ใช้การจับคู่คำ)</string>
+    <string name="listening">กำลังฟัง…</string>
+    <string name="type_command_hint">พิมพ์คำสั่ง เช่น เปิด YouTube</string>
+    <string name="app_not_found">ไม่พบแอพที่ต้องการ</string>
+    <string name="open_app_failed">เปิด %1$s ไม่ได้</string>
+    <string name="open_app_success">เปิด %1$s ให้แล้วค่ะ</string>
+    <string name="stt_unavailable">ไม่พบระบบรู้จำเสียงบนเครื่องนี้</string>
+    <string name="stt_no_speech_heard">ไม่ได้ยินคำสั่ง</string>
+    <string name="stt_recognition_error">ฟังไม่ชัด ลองใหม่อีกครั้ง</string>
+
+    <string name="onboarding_model_desc">ดาวน์โหลดโมเดลจดจำคำปลุก (ครั้งเดียว แล้วใช้งานแบบออฟไลน์ตลอดไป)</string>
+    <string name="download_model">ดาวน์โหลด</string>
+    <string name="downloading_model">กำลังดาวน์โหลด…</string>
+    <string name="model_ready">พร้อมใช้งาน</string>
+    <string name="model_download_error">ดาวน์โหลดโมเดลไม่สำเร็จ ลองใหม่อีกครั้ง</string>
+
+    <!-- Phase 4 settings screen. onboarding_title ("ตั้งค่า") is its heading. -->
+    <string name="settings_open">ตั้งค่า</string>
+    <string name="settings_back">ย้อนกลับ</string>
+    <string name="settings_voice_section">เสียงพูด</string>
+    <string name="settings_speech_rate">ความเร็วในการพูด</string>
+    <string name="settings_speech_pitch">ระดับเสียงสูงต่ำ</string>
+    <string name="settings_multiplier">%1$.1f เท่า</string>
+    <!-- Speaks a sample so the sliders can be judged by ear on the spot, rather than by
+         saying a wake word and waiting for a real confirmation. -->
+    <string name="settings_test_voice">ลองฟัง</string>
+    <!-- Deliberately mixed: a Latin name the app knows how to say in Thai, a time, and an
+         English title, so one tap exercises every path the confirmations go through. -->
+    <string name="settings_voice_sample">สวัสดีค่ะ นี่คือเสียงของ Uriel ตั้งปลุก 6 โมงครึ่ง ให้แล้วค่ะ เปิดเพลง Bohemian Rhapsody ให้แล้วค่ะ</string>
+    <string name="settings_tts_engine">เอนจินเสียง</string>
+    <string name="settings_tts_system_default">ค่าเริ่มต้นของเครื่อง</string>
+    <string name="settings_tts_voice">เสียงภาษาไทย</string>
+    <string name="settings_tts_voice_auto">อัตโนมัติ (%1$s)</string>
+    <string name="settings_tts_voice_network">%1$s (ต้องใช้เน็ต)</string>
+    <string name="settings_english_for_latin">อ่านคำอังกฤษด้วยเสียงอังกฤษ</string>
+    <string name="settings_english_for_latin_hint">ชื่อเพลงหรือชื่อคนที่เป็นภาษาอังกฤษจะอ่านด้วยเสียงอังกฤษแทนเสียงไทย ปิดถ้าฟังแล้วสะดุด</string>
+
+    <string name="settings_wake_section">คำปลุก</string>
+    <string name="settings_wake_confidence">ความมั่นใจขั้นต่ำ</string>
+    <string name="settings_wake_confidence_alone">ความมั่นใจขั้นต่ำ (ได้ยินแค่ชื่อ)</string>
+    <string name="settings_percent">%1$d%%</string>
+    <!-- Lower = wakes more easily but risks waking itself; higher = fewer false wakes but
+         more missed ones. Stated in those terms because that is the actual trade. -->
+    <string name="settings_wake_hint">ยิ่งต่ำยิ่งปลุกง่าย แต่เสี่ยงปลุกเองจากเสียงรอบข้าง</string>
+
+    <string name="settings_llm_section">โหมดเข้าใจภาษาธรรมชาติ</string>
+    <string name="settings_llm_enabled">ใช้โมเดล AI ตีความคำสั่ง</string>
+    <string name="settings_llm_hint">ปิดแล้วจะใช้การจับคำสำคัญแทน โมเดลยังอยู่ในเครื่อง ไม่ได้ถูกลบ</string>
+
+    <!-- Short spoken acknowledgments after a wake word is detected. Trivial to reword. -->
+    <string-array name="wake_ack_phrases">
+        <item>ว่าไงคะ</item>
+        <item>ฟังอยู่ค่ะ</item>
+    </string-array>
+
+    <!-- Home screen. Plain Thai, one idea per line: the screen is read by someone who
+         wants to know "can I use it yet, and how", not how it works inside. -->
+    <string name="home_tagline">ผู้ช่วยสั่งงานด้วยเสียง ทำงานในเครื่อง</string>
+    <string name="home_ready_title">พร้อมใช้งานแล้ว</string>
+    <string name="home_ready_body">กดเริ่มใช้งาน แล้วพูดว่า “Hey Uriel” ตามด้วยคำสั่ง หรือแตะปุ่มสีทองที่ลอยอยู่บนจอ</string>
+    <string name="home_not_ready_title">อีก %1$d ขั้นตอนก็ใช้ได้แล้ว</string>
+    <string name="home_not_ready_body">ทำขั้นตอนที่จำเป็นด้านล่างให้ครบ ปุ่มเริ่มใช้งานจะกดได้เอง</string>
+    <string name="home_started">Uriel เริ่มทำงานแล้ว ปิดหน้านี้ได้เลย</string>
+    <string name="home_help_button">Uriel ทำอะไรได้บ้าง</string>
+    <string name="home_required_section">ขั้นตอนที่จำเป็น</string>
+    <string name="home_optional_section">เพิ่มความสามารถ (ไม่บังคับ)</string>
+    <string name="step_done">เรียบร้อย</string>
+
+    <string name="step_mic_title">ไมโครโฟน</string>
+    <string name="step_mic_body">ให้ Uriel ได้ยินคำปลุกและคำสั่งของคุณ</string>
+    <string name="step_overlay_title">แสดงทับแอพอื่น</string>
+    <string name="step_overlay_body">ให้ปุ่มลอยและหน้าต่างคำสั่งขึ้นมาได้ทุกหน้าจอ</string>
+    <string name="step_notification_title">การแจ้งเตือน</string>
+    <string name="step_notification_body">ให้เห็นว่า Uriel ทำงานอยู่ และกดหยุดได้จากแถบแจ้งเตือน</string>
+    <string name="step_wake_title">คำปลุก “Hey Uriel”</string>
+    <string name="step_wake_body">ดาวน์โหลดครั้งเดียวประมาณ 40 MB แล้วฟังคำปลุกได้โดยไม่ต้องใช้เน็ต</string>
+    <string name="step_contacts_title">รายชื่อผู้ติดต่อ</string>
+    <string name="step_contacts_body">ใช้กับ “โทรหาแม่” หรือ “ส่งข้อความหา…” ถ้าไม่อนุญาต อย่างอื่นก็ยังใช้ได้ปกติ</string>
+    <string name="step_spotify_title">Spotify</string>
+    <string name="step_spotify_body">ให้ “เปิดเพลง…” เล่นเพลงให้เองทันที ต้องมี Premium และใช้เน็ต</string>
+    <string name="step_ai_title">โหมดเข้าใจภาษาธรรมชาติ</string>
+    <string name="step_ai_body">โมเดล AI ในเครื่อง ช่วยให้พูดได้หลากหลาย ไม่ต้องจำคำสั่งเป๊ะ ดาวน์โหลดครั้งเดียว 2.6 GB</string>
+
+    <!-- Settings: the destructive model action lives here, away from the start button.
+         On the home screen it once sat directly above "start", and a mistimed tap
+         deleted the 2.6 GB model. -->
+    <string name="settings_model_section">โมเดล AI</string>
+    <string name="settings_model_delete_confirm_title">ลบโมเดล AI?</string>
+    <string name="settings_model_delete_confirm_body">Uriel จะกลับไปใช้การจับคำสำคัญแทน ถ้าจะใช้อีกต้องดาวน์โหลด 2.6 GB ใหม่</string>
+    <string name="settings_model_delete_confirm">ลบ</string>
+    <string name="settings_model_absent">ยังไม่ได้ดาวน์โหลดโมเดล AI</string>
+
+    <!-- Help screen. Every example phrase is one the parsers are known to accept: they
+         use the lead phrases in KeywordDeepActionParser / PlayIntent / AlarmActionParser. -->
+    <string name="help_title">Uriel ทำอะไรได้บ้าง</string>
+    <string name="help_intro">พูดว่า “Hey Uriel” หรือแตะปุ่มสีทองบนจอ รอให้ตอบว่า “ว่าไงคะ” แล้วพูดคำสั่งได้เลย จะพิมพ์แทนก็ได้</string>
+    <string name="help_examples_label">ลองพูดว่า</string>
+
+    <string name="help_apps_title">เปิดแอพ</string>
+    <string name="help_apps_body">เปิดแอพที่ติดตั้งในเครื่องตามชื่อ</string>
+    <string name="help_apps_examples">“เปิด YouTube” · “เปิดไลน์” · “เปิดกล้อง”</string>
+
+    <string name="help_call_title">โทรออก</string>
+    <string name="help_call_body">เปิดหน้าโทรพร้อมเบอร์ไว้ให้ คุณกดโทรเอง</string>
+    <string name="help_call_examples">“โทรหาแม่” · “โทร 081 234 5678”</string>
+
+    <string name="help_message_title">ส่งข้อความและไลน์</string>
+    <string name="help_message_body">พิมพ์ข้อความไว้ให้ คุณตรวจแล้วกดส่งเอง ถ้าเป็นไลน์ ให้เลือกคนรับในแอพไลน์</string>
+    <string name="help_message_examples">“ส่งข้อความหาแม่ว่าเดี๋ยวถึง” · “ส่งไลน์หาแม่ว่าถึงบ้านแล้ว”</string>
+
+    <string name="help_music_title">เพลง</string>
+    <string name="help_music_body">เล่นเพลง เพลย์ลิสต์ หรือเพลงที่ถูกใจใน Spotify ให้ทันที ถ้ายังไม่ได้เชื่อม Spotify หรือไม่มีเน็ต จะเปิดหน้าเพลงไว้ให้กดเล่นเอง</string>
+    <string name="help_music_examples">“เปิดเพลงแสงสุดท้าย” · “เปิดเพลย์ลิสต์เจป็อป” · “เปิดเพลงที่ถูกใจ”</string>
+
+    <string name="help_alarm_title">ตั้งปลุก</string>
+    <string name="help_alarm_body">ตั้งนาฬิกาปลุกให้ทันทีโดยไม่ต้องกดยืนยัน พูดเวลาแบบไทยได้เลย</string>
+    <string name="help_alarm_examples">“ตั้งปลุก 6 โมงครึ่ง” · “ตั้งปลุกตี 5” · “ตั้งปลุก 2 ทุ่ม”</string>
+
+    <string name="help_nav_title">นำทาง</string>
+    <string name="help_nav_body">เปิดแผนที่พร้อมเส้นทางไปยังที่ที่บอก</string>
+    <string name="help_nav_examples">“นำทางไปสยามพารากอน” · “พาไปสนามบินสุวรรณภูมิ”</string>
+
+    <string name="help_search_title">ค้นหา</string>
+    <string name="help_search_body">เปิดผลการค้นหาในเบราว์เซอร์</string>
+    <string name="help_search_examples">“ค้นหาร้านกาแฟแถวนี้” · “ค้นหาวิธีทำต้มยำ”</string>
+
+    <string name="help_settings_title">หน้าตั้งค่าเครื่อง</string>
+    <string name="help_settings_body">เปิดหน้าตั้งค่านั้นไว้ให้ คุณแตะเปิดหรือปิดเอง</string>
+    <string name="help_settings_examples">“เปิดไวไฟ” · “เปิดบลูทูธ” · “ตั้งค่าแบตเตอรี่”</string>
+
+    <string name="help_safety_title">สิ่งที่ Uriel ไม่ทำแทนคุณ</string>
+    <string name="help_safety_body">Uriel ไม่กดโทรออกและไม่กดส่งข้อความเอง ทุกครั้งจะเตรียมหน้าจอไว้ให้คุณยืนยัน และจะพูดว่า “เตรียมไว้ให้แล้ว” ไม่ใช่ “ทำแล้ว”\n\nคำปลุก การฟังคำสั่ง และโมเดล AI ทำงานในเครื่องทั้งหมด ส่วนที่ต้องใช้เน็ตมีแค่ การเล่นเพลงอัตโนมัติผ่าน Spotify การค้นหาเว็บ และแผนที่</string>
+</resources>
