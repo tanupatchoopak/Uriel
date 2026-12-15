@@ -43,4 +43,13 @@ enum class SearchApp(
         "spotify:search:",
         listOf("สปอติฟาย", "spotify"),
     ),
+
+    /** The web link, not `shopeeth://search`: probed on device, the custom scheme
+     *  opens the home screen and drops the query, while this one lands on results
+     *  both cold and warm. Searching only — nothing is added to a cart. */
+    SHOPEE(
+        "com.shopee.th",
+        "https://shopee.co.th/search?keyword=",
+        listOf("ช้อปปี้", "ช็อปปี้", "ชอปปี้", "shopee"),
+    ),
 }

@@ -58,6 +58,14 @@ class AppSearchParserTest {
         assertEquals(search(SearchApp.YOUTUBE, "แมว"), parse("ช่วยหาคลิปแมวในยูทูปหน่อยครับ"))
     }
 
+    @Test fun `shopee in its spoken spellings`() {
+        assertEquals(search(SearchApp.SHOPEE, "ร่มกันแดด"), parse("หาร่มกันแดดในช้อปปี้"))
+        assertEquals(search(SearchApp.SHOPEE, "คีย์บอร์ด"), parse("ค้นหาคีย์บอร์ดในช็อปปี้"))
+        assertEquals(search(SearchApp.SHOPEE, "เคสมือถือ"), parse("เปิดช้อปปี้หาเคสมือถือ"))
+        assertEquals(search(SearchApp.SHOPEE, "phone case"), parse("search phone case on Shopee"))
+        assertEquals(parse("เปิดช้อปปี้", downstream), parse("เปิดช้อปปี้"))
+    }
+
     @Test fun `a kind word alone is kept as the query`() {
         // "หาเพลงในสปอติฟาย": there is nothing but "เพลง" to search for, so keep it
         // rather than searching for nothing.

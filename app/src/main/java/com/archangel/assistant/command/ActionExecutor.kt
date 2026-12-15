@@ -412,6 +412,7 @@ class ActionExecutor(
         SearchApp.MAPS -> R.string.search_app_maps
         SearchApp.PLAY_STORE -> R.string.search_app_play_store
         SearchApp.SPOTIFY -> R.string.search_app_spotify
+        SearchApp.SHOPEE -> R.string.search_app_shopee
     }
 
     private fun SystemScreen.labelRes(): Int = when (this) {
