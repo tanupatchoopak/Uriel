@@ -34,6 +34,10 @@ sealed interface Action {
      *  cannot know, like a price, the weather, or today's news. */
     data class WebSearch(val query: String) : Action
 
+    /** Open [app] on its own results for [query] — "หาคลิปแมวในยูทูป". Only searches;
+     *  never plays, buys or installs anything it finds. */
+    data class SearchInApp(val app: SearchApp, val query: String) : Action
+
     /** Open a device screen. Opening is all Archangel can do; it cannot toggle the
      *  setting itself, and the spoken confirmation must not imply otherwise. */
     data class OpenSystemScreen(val screen: SystemScreen) : Action

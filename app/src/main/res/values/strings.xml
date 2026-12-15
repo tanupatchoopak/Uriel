@@ -31,6 +31,11 @@
     <string name="navigate_prepared">เปิดแผนที่ไป %1$s ให้แล้วค่ะ</string>
     <string name="navigate_fallback_web">เปิดแผนที่ไม่ได้ค่ะ ขอค้นหา %1$s ให้แทนนะคะ</string>
     <string name="search_prepared">ค้นหา %1$s ให้แล้วค่ะ</string>
+    <string name="search_in_app_prepared">ค้นหา %1$s ใน%2$s ให้แล้วค่ะ</string>
+    <string name="search_app_youtube">ยูทูบ</string>
+    <string name="search_app_maps">แผนที่</string>
+    <string name="search_app_play_store">เพลย์สโตร์</string>
+    <string name="search_app_spotify">สปอติฟาย</string>
     <string name="play_playing">เปิดเพลง %1$s ให้แล้วค่ะ</string>
     <string name="play_no_device">ยังไม่พบเครื่องเล่นค่ะ ลองเปิดแอพสปอติฟายค้างไว้แล้วสั่งใหม่นะคะ</string>
     <string name="play_not_found">ไม่พบเพลง %1$s ในสปอติฟายค่ะ</string>
@@ -195,8 +200,8 @@
     <string name="help_nav_examples">“นำทางไปสยามพารากอน” · “พาไปสนามบินสุวรรณภูมิ”</string>
 
     <string name="help_search_title">ค้นหา</string>
-    <string name="help_search_body">เปิดผลการค้นหาในเบราว์เซอร์</string>
-    <string name="help_search_examples">“ค้นหาร้านกาแฟแถวนี้” · “ค้นหาวิธีทำต้มยำ”</string>
+    <string name="help_search_body">เปิดผลการค้นหาในเบราว์เซอร์ หรือในแอปที่บอก (YouTube, แผนที่, Play Store, Spotify)</string>
+    <string name="help_search_examples">“ค้นหาร้านกาแฟแถวนี้” · “หาคลิปแมวในยูทูป” · “เปิดยูทูปหาเพลงบอดี้สแลม”</string>
 
     <string name="help_settings_title">หน้าตั้งค่าเครื่อง</string>
     <string name="help_settings_body">เปิดหน้าตั้งค่านั้นไว้ให้ คุณแตะเปิดหรือปิดเอง</string>

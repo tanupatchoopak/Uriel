@@ -35,6 +35,7 @@ import com.archangel.assistant.R
 import com.archangel.assistant.apps.InstalledAppsRepository
 import com.archangel.assistant.command.Action
 import com.archangel.assistant.command.AlarmActionParser
+import com.archangel.assistant.command.AppSearchParser
 import com.archangel.assistant.command.ActionExecutor
 import com.archangel.assistant.command.KeywordDeepActionParser
 import com.archangel.assistant.command.LlmActionParser
@@ -112,7 +113,9 @@ class OverlayService : Service() {
             // user's own words, and the model answers it with APP: นาฬิกาปลุก — opening
             // the clock and setting nothing. See AlarmActionParser.
             AlarmActionParser(
-                LlmActionParser(
+                // Same reason one layer in: "หาคลิปแมวในยูทูป" carries its query in the
+                // user's words, and the model answers APP: ยูทูป. See AppSearchParser.
+                AppSearchParser(LlmActionParser(
                     // The keyword layer sits between the LLM and the Phase 1 matcher, so
                     // deep actions work in their explicit phrasings even with no model
                     // downloaded — and so the LLM's own fallback paths have somewhere
@@ -128,7 +131,7 @@ class OverlayService : Service() {
                     // make tools/llm-eval.sh unmeasurable whenever the switch was off.
                     isLlmAvailable = { prefs.llmEnabled && llmEngine.isAvailable() },
                     contacts = contactsRepository,
-                )
+                ))
             ),
         )
 

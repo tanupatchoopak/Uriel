@@ -16,3 +16,8 @@ app/build/
 *.litertlm
 *.jks
 *.keystore
+
+# Locally installed agent skills (npx skills); links hold absolute local paths
+.agents/
+.claude/
+skills-lock.json

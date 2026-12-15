@@ -91,6 +91,7 @@ class ActionExecutor(
             is Action.Speak -> voiceOutputManager.speak(action.text, done)
             is Action.Navigate -> navigate(action.place, done)
             is Action.WebSearch -> webSearch(action.query, done)
+            is Action.SearchInApp -> searchInApp(action.app, action.query, done)
             is Action.OpenSystemScreen -> openSystemScreen(action.screen, done)
             is Action.Dial -> dial(action.target, done)
             is Action.ComposeSms -> composeSms(action.target, action.body, done)
@@ -333,6 +334,25 @@ class ActionExecutor(
         }
     }
 
+    /**
+     * Opens [app] on its own results for [query]. Pinned to the app's package so the
+     * link cannot be taken by a browser — YouTube's is an https URL any browser accepts,
+     * and the user asked for the app. If the app is missing, a web search for the same
+     * words is still useful, so this degrades rather than failing, as [navigate] does.
+     */
+    private fun searchInApp(app: SearchApp, query: String, onDone: () -> Unit) {
+        val opened = launch(
+            Intent(Intent.ACTION_VIEW, Uri.parse(app.searchUriPrefix + Uri.encode(query)))
+                .setPackage(app.packageName)
+        )
+        if (opened) {
+            val name = context.getString(app.labelRes())
+            voiceOutputManager.speak(context.getString(R.string.search_in_app_prepared, query, name), onDone)
+        } else {
+            webSearch(query, onDone)
+        }
+    }
+
     private fun webSearch(query: String, onDone: () -> Unit) {
         val searched = launch(
             Intent(Intent.ACTION_WEB_SEARCH).putExtra(SearchManager.QUERY, query)
@@ -387,6 +407,13 @@ class ActionExecutor(
 
     /** Screen names stay in strings.xml so [SystemScreen] itself has no Thai copy in it
      *  and remains unit-testable as plain data. */
+    private fun SearchApp.labelRes(): Int = when (this) {
+        SearchApp.YOUTUBE -> R.string.search_app_youtube
+        SearchApp.MAPS -> R.string.search_app_maps
+        SearchApp.PLAY_STORE -> R.string.search_app_play_store
+        SearchApp.SPOTIFY -> R.string.search_app_spotify
+    }
+
     private fun SystemScreen.labelRes(): Int = when (this) {
         SystemScreen.WIFI -> R.string.system_screen_wifi
         SystemScreen.BLUETOOTH -> R.string.system_screen_bluetooth
