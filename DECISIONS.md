@@ -21,6 +21,7 @@ D-001 to D-016 were made between 2026-08-26 and 2026-12-16 and recorded on 2026-
 - D-014 — 2026-09-10 — No confirmation turn, no multi-turn state
 - D-015 — 2026-09-10 — Duplicate-name ties stay alphabetical; no call-log access
 - D-016 — 2026-12-16 — Phase 4 M4 re-scoped to in-app search; M5 judged done
+- D-017 — 2026-12-16 — In-app search covers only apps on the phone; no Lazada or TikTok
 
 ## D-001 — 2026-08-26 — Single device, sideloaded, offline-first
 Status: accepted
@@ -117,3 +118,10 @@ Status: accepted
 Decision: M4 (per-app templates) is now in-app search: `command/AppSearch.kt` (`SearchApp`: YouTube, Maps, Play Store, Spotify search page) plus `AppSearchParser` (D-012). M5 (confirmation content) is complete, because confirmations already name the person, song or time and say "prepared" rather than "done".
 Rationale: The Spotify, LINE, settings and Maps templates already existed.
 Evidence: uncommitted work in `command/AppSearch*.kt`, `AppSearchParserTest.kt`
+
+## D-017 — 2026-12-16 — In-app search covers only apps on the phone; no Lazada or TikTok
+Status: accepted
+Decision: `SearchApp` holds only apps that are installed on the owner's phone and whose search link has been probed on it: YouTube, Maps, Play Store, Spotify, Shopee. Lazada and TikTok are not installed, the owner will not install them, and they are not to be added.
+Rationale: An entry must be proven to land on a results screen on the device (see `AppSearch.kt`). An app that is not installed cannot be probed, and it would never be used anyway (D-001: one device).
+Consequences: Don't propose Lazada or TikTok support again. A new app is added only after it is installed and its link has been probed.
+Evidence: `pm list packages --user 0` on 2026-12-16 showed only `com.shopee.th` among the three.

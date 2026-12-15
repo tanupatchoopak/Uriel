@@ -23,6 +23,5 @@ Phases 1–3 are complete and were verified on device (see DECISIONS D-003 to D-
 2. Say "เปิดเพลย์ลิสต์โปรด" aloud to confirm the alternatives retry picks the right hypothesis.
 
 ## Later / ideas
-- Lazada and TikTok search links: neither app is installed on the phone, so they were not probed. Probe and add them only if the owner installs them.
 - After a debug-broadcast command, the overlay panel stays open on "กำลังคิด..." on top of the opened app for at least 15 s. This happens with the old command "เปิดยูทูป" too, so it is not M4. Not yet checked whether it also happens with spoken commands.
 - README is stale: it still says 94 unit tests and "Phase 4 (not started)". Refresh it (M4 is now committed).
